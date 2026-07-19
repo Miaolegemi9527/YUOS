@@ -7,6 +7,10 @@
 ---
 
 ## 下载地址
+**未完待续，做完开源**
+
+**小语（Windows端待定）**
+
 **小语（Mac端）** https://github.com/Miaolegemi9527/YUOS/releases
 
 ## 一、应用介绍
